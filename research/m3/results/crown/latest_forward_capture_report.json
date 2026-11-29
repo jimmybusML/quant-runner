@@ -1,15 +1,15 @@
 {
   "protocol": "M3_CROWN_FORWARD_CAPTURE_REPORT_V1",
-  "generated_utc": "2026-11-29T13:00:22.159326Z",
+  "generated_utc": "2026-11-29T22:33:16.828115Z",
   "data_source": "TotalCorner bookmaker=crown only",
   "forecast_source": "M3 OpenFootball forward-only shadow; public M3 ledger only",
   "forecasts_considered": 456,
-  "fixtures_with_unique_schedule_identity": 7,
+  "fixtures_with_unique_schedule_identity": 11,
   "forecast_input_fingerprint_sha256": "8e3e5d99dd2dbec8b589b6046dc7f49b3d954d1d5318dfd92fd55fb54635b083",
   "forecast_input_changed_vs_previous_run": false,
-  "new_learning_information": true,
+  "new_learning_information": false,
   "new_learning_information_baseline": "previous_capture_report",
-  "quote_commitments_added": 6,
+  "quote_commitments_added": 0,
   "quote_commitments_total": 264,
   "quote_commitments_by_market": {
     "AH": 159,
@@ -24,40 +24,15 @@
     "I1|OU": 6
   },
   "status_counts": {
-    "RESPONSE_AFTER_KICKOFF": 2,
-    "CROWN_IDENTIFIED": 5
+    "RESPONSE_AFTER_KICKOFF": 3,
+    "CROWN_IDENTIFIED": 8
   },
   "rejected_counts": {
-    "schedule_identity_missing_or_ambiguous": 145
+    "schedule_identity_missing_or_ambiguous": 141
   },
   "source_timezone": "Asia/Shanghai",
   "timezone_semantics": "configured existing TotalCorner UTC+08:00 profile interpreted as Asia/Shanghai",
-  "mean_ev_by_market_model_side": {
-    "AH|bivariate_poisson|away": {
-      "n": 1,
-      "mean_expected_unit_return": 0.19399293
-    },
-    "AH|bivariate_poisson|home": {
-      "n": 1,
-      "mean_expected_unit_return": -0.22842441
-    },
-    "AH|dixon_coles|away": {
-      "n": 1,
-      "mean_expected_unit_return": 0.18906333
-    },
-    "AH|dixon_coles|home": {
-      "n": 1,
-      "mean_expected_unit_return": -0.22248064
-    },
-    "AH|poisson|away": {
-      "n": 1,
-      "mean_expected_unit_return": 0.19149154
-    },
-    "AH|poisson|home": {
-      "n": 1,
-      "mean_expected_unit_return": -0.22623838
-    }
-  },
+  "mean_ev_by_market_model_side": {},
   "scope_note": "The research scope remains six M3 leagues; the current OpenFootball forward forecast feed has no B1 fixtures, so B1 coverage is zero until a compatible independent M3 forecast source is available.",
   "quote_values_or_raw_response_persisted": false,
   "m1_m2_mr1_inputs_read": false,
