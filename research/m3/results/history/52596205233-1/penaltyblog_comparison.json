@@ -1,0 +1,266 @@
+{
+  "protocol": "M3_PENALTYBLOG_SNAPSHOT_COMPARISON_V1",
+  "status": "COMPARABLE_TEST_SET",
+  "previous_run_utc": "2026-12-29T11:56:16.510211+00:00",
+  "current_run_utc": "2026-12-29T19:30:02.227069+00:00",
+  "test_set_identity_matches": true,
+  "input_fingerprint_matches": true,
+  "penaltyblog_version_matches": true,
+  "comparison": [
+    {
+      "model": "bivariate_poisson",
+      "market": "1x2",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0035950430078442,
+          "current": 1.0035950743550868,
+          "delta": 3.134724257947141e-08
+        },
+        "brier": {
+          "previous": 0.5991271265465864,
+          "current": 0.5991271502890035,
+          "delta": 2.3742417143424177e-08
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "bivariate_poisson",
+      "market": "ah_home_0",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0035950430078442,
+          "current": 1.0035950743550868,
+          "delta": 3.134724257947141e-08
+        },
+        "brier": {
+          "previous": 0.5991271265465864,
+          "current": 0.5991271502890035,
+          "delta": 2.3742417143424177e-08
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "bivariate_poisson",
+      "market": "ou_over_2_5",
+      "metrics": {
+        "log_loss": {
+          "previous": 0.6868068647674377,
+          "current": 0.6868069188035174,
+          "delta": 5.4036079721875296e-08
+        },
+        "brier": {
+          "previous": 0.24666566363434955,
+          "current": 0.24666569064499877,
+          "delta": 2.701064921728502e-08
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "dixon_coles",
+      "market": "1x2",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0036078929522279,
+          "current": 1.0036172904789828,
+          "delta": 9.397526754995056e-06
+        },
+        "brier": {
+          "previous": 0.5991078944533181,
+          "current": 0.5991146734738291,
+          "delta": 6.779020510938594e-06
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "dixon_coles",
+      "market": "ah_home_0",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0036078929522279,
+          "current": 1.0036172904789828,
+          "delta": 9.397526754995056e-06
+        },
+        "brier": {
+          "previous": 0.5991078944533181,
+          "current": 0.5991146734738291,
+          "delta": 6.779020510938594e-06
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "dixon_coles",
+      "market": "ou_over_2_5",
+      "metrics": {
+        "log_loss": {
+          "previous": 0.6867742948130381,
+          "current": 0.6867791941372191,
+          "delta": 4.899324181018017e-06
+        },
+        "brier": {
+          "previous": 0.24663686830810783,
+          "current": 0.2466389694225511,
+          "delta": 2.1011144432647733e-06
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "poisson",
+      "market": "1x2",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0037138527670852,
+          "current": 1.003713862564587,
+          "delta": 9.797501698827205e-09
+        },
+        "brier": {
+          "previous": 0.5992774652812635,
+          "current": 0.599277466896035,
+          "delta": 1.6147715387049288e-09
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "poisson",
+      "market": "ah_home_0",
+      "metrics": {
+        "log_loss": {
+          "previous": 1.0037138527670852,
+          "current": 1.003713862564587,
+          "delta": 9.797501698827205e-09
+        },
+        "brier": {
+          "previous": 0.5992774652812635,
+          "current": 0.599277466896035,
+          "delta": 1.6147715387049288e-09
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    },
+    {
+      "model": "poisson",
+      "market": "ou_over_2_5",
+      "metrics": {
+        "log_loss": {
+          "previous": 0.6867567896660689,
+          "current": 0.6867567907176809,
+          "delta": 1.0516120196868428e-09
+        },
+        "brier": {
+          "previous": 0.24662957516409872,
+          "current": 0.24662957621776602,
+          "delta": 1.0536672923056045e-09
+        },
+        "n_predicted": {
+          "previous": 15118,
+          "current": 15118,
+          "delta": 0
+        },
+        "n_test_total": {
+          "previous": 17508,
+          "current": 17508,
+          "delta": 0
+        }
+      },
+      "test_set_identity_matches": true,
+      "predicted_row_count_matches": true
+    }
+  ],
+  "automatic_model_promotion": false,
+  "telegram_sent": false,
+  "note": "Metric deltas are emitted only when the full test-set identity and predicted-row count both match. A matching test set does not imply unchanged training inputs or model code; deltas are descriptive and no model is selected or promoted."
+}
